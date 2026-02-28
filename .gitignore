@@ -1,0 +1,22 @@
+# 排除 Tqsdk 源码，不推送至远程
+Tqsdk/
+Tqsdk
+
+# Python
+__pycache__/
+*.py[cod]
+*.pyo
+.Python
+*.so
+.eggs/
+*.egg-info/
+*.egg
+
+# 环境与 IDE
+.venv/
+venv/
+.env
+.idea/
+.vscode/
+*.swp
+*.swo
